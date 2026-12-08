@@ -5,10 +5,10 @@ A budget planner and expense tracker built with the MERN stack. Users can sign u
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ### Budget
-![Budget](screenshots/Budget.png)
+![Budget](Screenshots/Budget.png)
 
 ## Features
 
